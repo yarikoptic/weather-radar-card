@@ -73,7 +73,7 @@ export const SOURCE_CAPS: Record<string, SourceCaps> = {
     // src/noaa-frame-list.ts and `.dev/opengeo-noaa-research.md`.
     // This replaced the eventdriven ImageServer flow whose metadata then
     // refused browsers and forced blind 10-min quantisation plus a
-    // 15-min lag constant (3.7.0-alpha2's "math isn't mathing" era).
+    // 15-min lag constant (3.7.0-alpha2's "math isn't mathing" era).  codespell:ignore mathing
     //
     // intervalMin reflects the native scan cadence; the user-facing
     // stride is a free pick from strideChoices because frame times

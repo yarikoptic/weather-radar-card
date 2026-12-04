@@ -1,6 +1,21 @@
 [codespell]
 # Ref: https://github.com/codespell-project/codespell#using-a-config-file
-skip = .git,.gitignore,.gitattributes,*.svg,package-lock.json,.codespellrc
+# Non-English UI translations are skipped (src/localize/languages/*.json other than en.json)
+skip = .git,.git-meta,.gitignore,.gitattributes,.*cache,node_modules,.npm,*.svg,*.png,*.jpg,*.gif,*.min.*,package-lock.json,.codespellrc,*/languages/[!e]*.json,*/languages/es.json
 check-hidden = true
-# ignore-regex = 
-# ignore-words-list =
+# ignore-regex =
+ignore-words-list =
+  # Home Assistant object (`hass`) used throughout the code and docs
+  hass,
+  # NAM: North American Mesoscale weather model
+  nam,
+  # VOR: VHF omnidirectional range (aeronautical charts); also German "vor" in tests
+  vor,
+  # level-of-detail abbreviation (`|z<lod>` decision keys)
+  lod,
+  # `inForce` field name (alert effective time)
+  inforce,
+  # legitimate English word ("accumulating")
+  accreting,
+  # accepted spelling, used consistently across code and tests
+  unparseable
